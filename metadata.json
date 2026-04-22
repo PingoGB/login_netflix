@@ -1,0 +1,6 @@
+{
+  "name": "Netflix Clone Login",
+  "description": "Uma réplica fiel da tela de login da Netflix com validação de autenticação real usando Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
